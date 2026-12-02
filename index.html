@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<!-- IRON CORNER v1.0.0 | © 2026 JustMadeGames (방금게임즈). All rights reserved. | build ic-poki-1.0.0-202612022307-23cc -->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<title>IRON CORNER</title>
+<meta name="description" content="Break it. Rip it. Wear it. A pixel robot-fighting game where you rip parts off your rivals and weld them onto your own scrap bot." />
+<link rel="icon" href="data:," />
+<meta name="author" content="JustMadeGames" />
+<meta name="copyright" content="© 2026 JustMadeGames (방금게임즈). All rights reserved." />
+
+<link rel="stylesheet" href="css/ic.f09c5745.css" />
+<script src="https://game-cdn.poki.com/scripts/v2/poki-sdk.js"></script>
+</head>
+<body>
+<div id="game">
+  <canvas id="screen"></canvas>
+
+  <!-- loading -->
+  <div id="loader" class="layer">
+    <div class="ld-logo"><span class="ld-iron">IRON</span><span class="ld-corner">CORNER</span></div>
+    <div class="ld-bar"><i id="ld-fill"></i></div>
+    <div class="ld-txt" id="ld-txt"></div>
+  </div>
+
+  <!-- fight HUD -->
+  <div id="hud" class="layer" hidden>
+    <div class="plate plate-l" id="plate-p">
+      <div class="pl-top"><span class="pl-name" id="p-name">RUST-01</span><span class="pl-tag" id="p-tag"></span></div>
+      <div class="bar core"><i class="lag" id="p-lag"></i><i class="fill" id="p-core"></i><span class="bar-txt" id="p-core-txt"></span></div>
+      <div class="pips" id="p-pips"></div>
+    </div>
+    <div class="plate plate-r" id="plate-e">
+      <div class="pl-top"><span class="pl-tag" id="e-tag"></span><span class="pl-name" id="e-name">FOE</span></div>
+      <div class="bar core rev"><i class="lag" id="e-lag"></i><i class="fill" id="e-core"></i><span class="bar-txt" id="e-core-txt"></span></div>
+      <div class="pips rev" id="e-pips"></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-pause" aria-label="Pause"><span class="ico-pause"></span></button>
+
+    <div class="targets" id="targets"></div>
+
+    <button type="button" id="act" class="act" aria-label="Action">
+      <span class="act-halo" aria-hidden="true"></span>
+      <span class="act-ring" id="act-ring"></span>
+      <span class="act-ticks" aria-hidden="true"></span>
+      <span class="act-core">
+        <span class="act-kicker" id="act-kicker"></span>
+        <span class="act-label" id="act-label">CHARGE</span>
+        <span class="act-sub" id="act-sub">0%</span>
+      </span>
+      <span class="act-key">SPACE</span>
+    </button>
+
+    <div class="keys" id="keys">
+      <span class="k"><b class="cap">1</b><b class="cap">-</b><b class="cap">5</b><b class="cap mouse"></b><em id="k-target"></em></span>
+      <span class="k"><b class="cap wide">SPACE</b><em id="k-action"></em></span>
+      <span class="k"><b class="cap">P</b><em id="k-pause"></em></span>
+    </div>
+  </div>
+
+  <!-- tutorial coach -->
+  <div id="coach" class="layer" hidden>
+    <canvas id="coach-dim"></canvas>
+    <div class="coach-box" id="coach-box">
+      <div class="coach-main" id="coach-main"></div>
+      <div class="coach-sub" id="coach-sub"></div>
+      <div class="coach-pager" id="coach-pager" aria-hidden="true"></div>
+      <div class="coach-tap" id="coach-tap"></div>
+    </div>
+    <div class="finger" id="finger" aria-hidden="true"><b class="finger-l" id="finger-l" hidden></b><i class="finger-a"></i></div>
+  </div>
+
+  <!-- big center stamps -->
+  <div id="stamp" class="layer stamp-layer" hidden><div class="stamp" id="stamp-txt"></div><div class="stamp-sub" id="stamp-sub"></div></div>
+
+  <!-- banner (boss intro / phase) -->
+  <div id="banner" class="layer" hidden>
+    <div class="bn-stripe top"></div>
+    <div class="bn-body"><div class="bn-small" id="bn-small"></div><div class="bn-big" id="bn-big"></div><div class="bn-line" id="bn-line"></div></div>
+    <div class="bn-stripe bot"></div>
+  </div>
+
+  <!-- generic panel screens -->
+  <div id="panel" class="layer" hidden></div>
+
+  <!-- newspaper -->
+  <div id="news" class="layer" hidden></div>
+
+  <!-- pause -->
+  <div id="pause" class="layer" hidden></div>
+
+  <div id="caption" class="caption" hidden></div>
+  <div id="toast" class="toast" hidden></div>
+  <div id="rotate-hint" class="layer" hidden></div>
+</div>
+<script src="js/ic.3935ab0a.js"></script>
+</body>
+</html>
